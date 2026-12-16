@@ -12,4 +12,12 @@ Close window Super + Q
 Screenshot PrintScreen
 Wlogout (logout, reboot, power off) Super + I
 |INSTALLATION|
+Fast install: copy this
+git clone [https://github.com/woof4268/woofkdots.git](https://github.com/woof4268/woofkdots.git) ~/woofk
+cd ~/woofk
+chmod +x install.sh
+./install.sh
+
+
 It works only on arch linux! Just download the file, unzip it and drag .install.sh into your terminal^^
+
