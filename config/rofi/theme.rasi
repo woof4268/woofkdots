@@ -1,0 +1,29 @@
+@import "~/.cache/wal/colors-rofi-dark.rasi"
+
+*{
+    bg: @background;
+    bg-alt: @alternate-normal-background;
+    fg: @foreground;
+    accent: @selected-normal-background;
+    accent-fg: @selected-normal-foreground;
+    border-col: @border-color;
+    background-color: transparent;
+    text-color: @fg;
+    font: "Google Sans 11";
+}
+
+window {
+    border: 2px;
+    border-color: @border-col;
+    border-radius: 50px;
+    padding: 14px;
+    width: 480px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    text-color: @fg;
+    border-radius: 15px;
+    padding: 8px 12 px;
+    margin: 0 0 10px 0;
+}

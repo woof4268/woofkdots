@@ -1,0 +1,31 @@
+font=Google Sans 11
+width=350
+height=50
+margin=16
+padding=14
+border-size=3
+border-radius=30
+icons=1
+max-icon-size=40
+markup=1
+format=<b>%s</b>\n%b
+anchor=top-right
+default-timeout=5000
+
+background-color=#070E07
+text-color=#c8e0e2
+border-color=#6EB7C7
+progress-color=over #6EB7C7
+
+[urgency=low]
+border-color=#5B9FAA
+default-timeout=4000
+
+[urgency=normal]
+border-color=#6EB7C7
+default-timeout=6000
+
+[urgency=high]
+border-color=#969666
+text-color=#c8e0e2
+default-timeout=0
