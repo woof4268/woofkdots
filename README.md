@@ -13,9 +13,15 @@ Screenshot PrintScreen
 Wlogout (logout, reboot, power off) Super + I
 |INSTALLATION|
 Fast install: copy this
-git clone [https://github.com/woof4268/woofkdots.git](https://github.com/woof4268/woofkdots.git) ~/woofk
+
+
+
+git clone [https://github.com/woof4268/woofkdots.git] ~/woofk
+
 cd ~/woofk
+
 chmod +x install.sh
+
 ./install.sh
 
 
