@@ -7,7 +7,7 @@ Hi! I'm newbie in linux and trying to do my own comfort configuration, i wanna t
 File manager (thunar) Super + E
 Terminal (kitty) Super + Return (Enter)
 Waypaper (change wallpapers) Super + W
-Launcher (wofi) Super + R
+Launcher (rofi) Super + R
 Close window Super + Q
 Screenshot PrintScreen
 Wlogout (logout, reboot, power off) Super + I
