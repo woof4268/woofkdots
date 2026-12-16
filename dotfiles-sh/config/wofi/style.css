@@ -1,0 +1,59 @@
+@import "__HOME__/.cache/wal/colors-waybar.css";
+
+window {
+    margin: 0px;
+    padding: 6px;
+    su background-color: @background;
+    border-radius: 16px;
+    border: 2px solid @color4;
+    font-family: "Google Sans";
+    font-size: 13px;
+}
+
+#input {
+    margin: 10px 12px 6px 12px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    color: @foreground;
+    background-color: @color0;
+}
+
+#outer-box {
+    margin: 4px;
+    padding: 4px;
+    border: none;
+    background-color: transparent;
+}
+
+#inner-box {
+    margin: 6px 10px 10px 10px;
+    border: none;
+    background-color: transparent;
+}
+
+#scroll {
+    margin: 0px;
+}
+
+#entry {
+    margin: 3px 0px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    color: @foreground;
+    background-color: transparent;
+}
+
+#entry:selected {
+    background-color: @color4;
+    color: @background;
+    font-weight: bold;
+}
+
+#img {
+    margin-right: 10px;
+}
+
+#text {
+    margin-left: 2px;
+}

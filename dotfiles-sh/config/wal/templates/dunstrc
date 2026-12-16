@@ -1,0 +1,35 @@
+[global]
+    font = Google Sans 11
+    corner_radius = 16
+    frame_width = 3
+    padding = 14
+    horizontal_padding = 16
+    width = (320, 420)
+    origin = top-right
+    offset = (20, 20)
+    transparency = 8
+    separator_height = 2
+    separator_color = frame
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+    format = "<b></b>
+"
+
+[urgency_low]
+    background = "{background}"
+    foreground = "{foreground}"
+    frame_color = "{color2}"
+    timeout = 4
+
+[urgency_normal]
+    background = "{background}"
+    foreground = "{foreground}"
+    frame_color = "{color4}"
+    timeout = 6
+
+[urgency_critical]
+    background = "{background}"
+    foreground = "{color0}"
+    frame_color = "{color1}"
+    timeout = 0

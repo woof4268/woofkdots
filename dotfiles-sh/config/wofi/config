@@ -1,0 +1,9 @@
+show=drun
+width=520
+height=420
+location=center
+prompt=>
+allow_images=true
+image_size=28
+insensitive=true
+hide_scroll=true
